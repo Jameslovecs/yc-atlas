@@ -1,6 +1,6 @@
 # YC Atlas
 
-A free, English-language research workspace for Y Combinator companies, founders, and evidence-backed lessons from startup outcomes.
+A free, English/Chinese research workspace for Y Combinator companies, founders, and evidence-backed lessons from startup outcomes.
 
 **Live product:** https://yc-atlas-five-years.jamesbonds520.chatgpt.site  
 **Portable public mirror:** https://jameslovecs.github.io/yc-atlas/
@@ -19,6 +19,17 @@ No signup, API keys, paid APIs, or server required. Built with browser-native Ja
 - Share a URL containing filters and an open company profile. Notes are never embedded in shared URLs.
 - Explore outcome counts by batch year and industry.
 - Read attributed founder/employee retrospectives and investigate every indexed inactive company.
+
+## English and Chinese
+
+Use the **English / 中文** switch in the header or in an open profile. The interface, filters, messages, methodology, and all nine reviewed research notes are bilingual. Company descriptions, founder biographies, proper names, and source headlines retain their original language.
+
+- [Open in Chinese](https://jameslovecs.github.io/yc-atlas/?lang=zh) · [Open in English](https://jameslovecs.github.io/yc-atlas/?lang=en).
+- Language selection follows the URL, then the saved browser preference, then the browser language. Unsupported languages fall back to English. Switching preserves filters, saved work, comparison selection, and an open note draft.
+- Shared URLs include the selected language. Chinese input methods are supported without searching mid-composition.
+- Search accepts common Chinese industry terms, such as 人工智能、开发者工具、金融科技. Reviewed notes can be searched by their English or Chinese text. This is not automatic translation of every company description.
+- CSV column names remain stable in English for importing into other tools. Research-note text uses the selected language; company records and personal notes retain their original text. JSON backups are language independent.
+- UI translations live in `dist/i18n.mjs`; reviewed Chinese notes live in `dist/data/cases.zh.json` keyed by canonical case ID. Translations cannot change source links or identities. Add both language versions when adding a reviewed note.
 
 ## Snapshot at launch
 
@@ -107,10 +118,12 @@ dist/
   index.html          accessible application shell
   style.css           responsive styling
   app.mjs             UI, views, dialogs, local workspace, exports
+  i18n.mjs            language selection and Chinese interface catalog
   core.mjs            pure filtering, pagination, sanitization, backup helpers
   data/
     companies.json    imported public directory snapshot
     cases.json        reviewed and attributed research notes
+    cases.zh.json     Chinese translations with unchanged source attribution
     research-leads.json  automated discovery results and audit counts
 scripts/
   ingest.py           reproducible public-data import
@@ -118,6 +131,7 @@ scripts/
   research_exclusions.json  reviewed false-positive exclusions
 tests/
   core.test.mjs       data invariants and core-flow tests
+  i18n.test.mjs       language resolution, search, translation boundaries
 .github/workflows/    public deployment and manual refresh
 ```
 

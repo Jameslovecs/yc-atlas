@@ -5,3 +5,21 @@
 .card-description,.research-card p,.body-copy,.dialog-summary{font-size:16px}.nav,.button,.filter select,.search-box input,.content-head,.founder-line,.card-footer,.filter-toggle,.chip,.text-button,.form-label,.facts strong,td{font-size:14px}.stat-label,.stat-note,.stat-value em,.subtle,.case-source,.source-type,.research-card .source-type,.tag,.batch,.status,.pagination,.card-footer,.founder-line{font-size:12px}.intro p,.founder-detail p,.research-card .lesson,.method-list li,.notice{font-size:16px}.tag,.batch,.status{font-size:12px}.card-description{min-height:51px}.company-card{min-height:280px}.company-card .text-button{font-size:14px}.filter select{max-width:190px}.research-tabs button{font-size:14px}.research-warning{font-size:14px}.company-card .card-title{font-size:18px}.card-footer{flex-wrap:wrap}.bar-row{font-size:14px;grid-template-columns:120px 1fr 45px}.table-sub,.evidence p{font-size:13px}@media(max-width:1150px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:600px){.grid{grid-template-columns:1fr}.filter select{max-width:170px}.company-card{min-height:255px}.content-head{font-size:14px}.bar-row{grid-template-columns:100px 1fr 40px;font-size:13px}} 
 .brand-icon{flex-shrink:0}
 @media(min-width:801px){.topbar{height:64px}main{padding-top:28px}.intro{margin-bottom:22px}.intro h1{font-size:30px;line-height:1.25}.intro p{margin-top:10px;font-size:14px}.intro-mark{transform:scale(.8);transform-origin:right center;height:110px}.stat{padding:16px 20px}.stat-value{font-size:28px;margin-top:5px}.stats{margin-bottom:22px}.filters{gap:7px}.filter select{max-width:125px;padding-left:9px;padding-right:23px}.filter select[data-filter=scope]{max-width:175px}.filter select[data-filter=year]{max-width:95px}.filter select[data-filter=country]{max-width:130px}.content-head{margin-top:20px}.chips{padding-top:12px}}
+/* Bilingual UI: original profiles keep their source language. */
+body{font-family:'DM Sans','PingFang SC','Microsoft YaHei','Noto Sans CJK SC',sans-serif}
+h1{font-family:Manrope,'PingFang SC','Microsoft YaHei',sans-serif}
+.nav>.nav-text{display:inline;width:auto;text-align:left;font-size:inherit;font-weight:inherit}
+.language-switch{display:inline-flex;align-items:center;gap:2px;padding:3px;border:1px solid var(--line);border-radius:8px;background:#f6f8f6;flex-shrink:0}
+.language-switch button{border:0;border-radius:5px;padding:6px 9px;background:transparent;color:var(--muted);font:inherit;font-size:12px;cursor:pointer;white-space:nowrap}
+.language-switch button[aria-pressed=true]{background:var(--ink);color:white}
+.language-switch button:focus-visible{outline:2px solid #537e69;outline-offset:2px}
+.top-right{gap:12px}
+.dialog-header-actions{display:flex;gap:12px;align-items:center;flex-shrink:0}
+.language-note{font-size:12px;color:#64736a;line-height:1.7;margin:10px 0 0}
+html[lang=zh-CN] h1{letter-spacing:.02em;line-height:1.5}
+html[lang=zh-CN] .eyebrow,html[lang=zh-CN] .tiny-label,html[lang=zh-CN] .brand small{letter-spacing:.08em}
+html[lang=zh-CN] .research-card p,html[lang=zh-CN] .method-list li,html[lang=zh-CN] .body-copy,html[lang=zh-CN] .notice,html[lang=zh-CN] .dialog-summary{line-height:1.9}
+@media(max-width:1100px){.topbar .free-label{display:none}.topbar .workspace-label,.topbar .slash{display:none}}
+@media(max-width:600px){.topbar{padding:0 20px}.top-right{gap:6px}.language-switch button{padding:6px 7px}.topbar #share{font-size:12px;padding:8px}.dialog-header{gap:10px;flex-wrap:wrap}.dialog-header h2{font-size:22px;line-height:1.5}.dialog-header-actions{margin-left:auto}.research-tabs{overflow:auto}.research-tabs button{white-space:nowrap}.language-note{margin-bottom:4px}}
+
+h1 .heading-primary{color:var(--ink)}

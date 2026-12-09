@@ -26,3 +26,19 @@ Performed in the actual browser UI:
 ## Limits
 
 This is functional release QA, not an exhaustive cross-browser/accessibility certification. Founder facts and company outcomes have not all been individually verified against first-party records. Research discovery is automated, not a complete review of every public postmortem. Saved workspaces are local to each browser and site origin.
+
+## Bilingual release — December 9, 2026
+
+Automated tests cover URL/preference/browser language priority, interpolation and escaping, complete Chinese research notes, unchanged source identities, localized batch labels, bilingual sector and research-theme search, and Unicode CSV. The original core-flow tests remain in place.
+
+Browser checks completed on the bilingual build:
+
+- Chinese shell, filters, country names, statuses, company/founder views, workspace, insights, dialogs, and methodology render correctly. Original profiles retain their source language.
+- Year 2022 + Inactive shows 93 companies before and after switching to English; canonical query parameters persist.
+- Searching 金融科技 returns 512 companies in the recent scope.
+- An unsaved Chinese note and list name survive switching languages inside the company dialog. Test draft was cleared without changing the existing saved workspace.
+- Reopening the root URL without a language parameter restores Chinese after an explicit language choice.
+- Chinese research search 共识 finds the three co-founder-alignment accounts. Factored Media opens in Chinese and switches to the English note with the same original source URL.
+- Exported all nine Chinese research notes through the UI; the downloaded UTF-8 CSV contains nine rows, Chinese summaries, and unchanged HTTPS source links.
+- At 390×844, both company and research pages have a 390 px document width and no page overflow. Navigation labels and language controls remain visible. The viewport override was reset.
+- No browser console errors in these flows. Actual operating-system IME composition was not simulated; the input handler defers searches until composition ends.

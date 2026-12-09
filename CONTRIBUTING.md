@@ -19,3 +19,7 @@ A company being inactive is never enough evidence to write a causal postmortem. 
 ## Code changes
 
 Use native ES modules and relative URLs. Avoid paid dependencies or services. Test filtering, saved-workspace behavior, export correctness, keyboard navigation, empty states, and narrow-screen layouts when changing those flows. Never include local notes, credentials, or private data in commits.
+
+## Translation updates
+
+Keep UI messages in `dist/i18n.mjs` and Chinese research notes in `dist/data/cases.zh.json`. Every reviewed case needs both language versions, including its uncertainty statement and reflection questions. Do not translate names or replace original source URLs. Run `npm test` after changing a case. Company/founder descriptions and user notes stay in their original language.
