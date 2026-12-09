@@ -1,0 +1,12 @@
+node_modules/
+.env*
+!.env.example
+all-source.json
+founder-source.json
+research-source.csv
+.cache/
+*.tar.gz
+.DS_Store
+
+__pycache__/
+*.pyc

@@ -1,0 +1,239 @@
+[
+  {
+    "id": "suggestr",
+    "company": "Suggestr",
+    "slug": "suggestr",
+    "year": 2022,
+    "batch": "Winter 2022",
+    "title": "Hear the founders explain the decision",
+    "author": "Aditya Mehta, interviewed by sid in sf",
+    "kind": "Founder interview",
+    "date": "2023-06-29",
+    "themes": [
+      "Co-founder alignment",
+      "Decision-making"
+    ],
+    "summary": "Mehta discusses Suggestr’s journey, evolving the idea during YC, diverging co-founder paths, and the decision to shut down. The interview includes a retrospective on what he would change.",
+    "lesson": "Use this interview to examine founder alignment as the product changes; the chapter at 14:29 covers diverging co-founders.",
+    "questions": [
+      "Do all founders still want to solve the same problem?",
+      "What would trigger a candid discussion about continuing?"
+    ],
+    "unknown": "The interview listing is not a full causal analysis. No financial figures or single definitive shutdown cause are asserted here.",
+    "url": "https://www.youtube.com/watch?v=wVhOCrlApwk",
+    "sourceTitle": "His Y Combinator company shut down — I asked him 9 questions",
+    "reviewed": "2026-12-08"
+  },
+  {
+    "id": "factored-media",
+    "company": "Factored Media",
+    "slug": null,
+    "year": 2023,
+    "batch": "Summer 2023 · founder account",
+    "title": "A pivot needs shared conviction",
+    "author": "Hardik Vala, co-founder",
+    "kind": "Founder postmortem",
+    "date": "2024-07-08",
+    "themes": [
+      "Co-founder alignment",
+      "Pivots"
+    ],
+    "summary": "Vala describes a team that abandoned its original news-industry direction while joining YC, struggled to find a new idea everyone believed in, and eventually split. This is his personal account of the company’s trajectory.",
+    "lesson": "Before a major pivot, explicitly revisit each founder’s motivation, commitment, and decision process. Agreement to join an accelerator does not establish agreement on a new mission.",
+    "questions": [
+      "What does each founder independently believe the company should build?",
+      "Which disagreements are about evidence, and which are about personal goals?"
+    ],
+    "unknown": "The company is not matched to a current directory record. This account represents one co-founder’s perspective, not an independently adjudicated explanation.",
+    "url": "https://www.hardikvala.com/blog/my-first-startup-the-post-mortem",
+    "sourceTitle": "My first startup...the post-mortem",
+    "reviewed": "2026-12-08"
+  },
+  {
+    "id": "atrium",
+    "company": "Atrium",
+    "slug": "atrium",
+    "year": 2018,
+    "batch": "Winter 2018",
+    "title": "Capital cannot supply a missing mission",
+    "author": "Justin Kan / The Quest",
+    "kind": "Founder retrospective",
+    "date": "2021-05-17",
+    "themes": [
+      "Product-market fit",
+      "Hiring",
+      "Founder motivation"
+    ],
+    "summary": "Kan reflects on Atrium’s closure, unclear customer focus, his limited interest in the domain, and the strain of losing customers and co-founders. He takes responsibility for his own decisions rather than assigning blame to the team.",
+    "lesson": "Write down who the company serves and why the founders want to serve them. Treat hiring and fundraising as commitments that need evidence of product-market fit.",
+    "questions": [
+      "Would you still choose this problem without the status attached to it?",
+      "Which customer evidence justifies the next hire?"
+    ],
+    "unknown": "This is a founder’s retrospective. It does not isolate the causal effect of each decision.",
+    "url": "https://thequestpod.substack.com/p/the-story-of-atrium",
+    "sourceTitle": "The Story of Atrium",
+    "reviewed": "2026-12-08"
+  },
+  {
+    "id": "tutorspree",
+    "company": "Tutorspree",
+    "slug": "tutorspree",
+    "year": 2011,
+    "batch": "Winter 2011",
+    "title": "A successful channel can conceal fragility",
+    "author": "Aaron Harris, co-founder",
+    "kind": "Founder postmortem",
+    "date": null,
+    "themes": [
+      "Distribution",
+      "Platform dependency"
+    ],
+    "summary": "Harris describes an abrupt loss of organic search traffic and the inability of alternative acquisition channels to supply sufficient leads. SEO dependence had shaped the company’s market coverage and resource allocation.",
+    "lesson": "Test a second acquisition channel before the first breaks. Measure lead quality and achievable volume, not only rankings or acquisition cost.",
+    "questions": [
+      "What happens to the business if the largest channel disappears tomorrow?",
+      "Can another channel produce enough qualified customers at a viable cost?"
+    ],
+    "unknown": "Harris linked the timing to a Google update but did not claim certainty about the algorithmic cause.",
+    "url": "https://blog.aaronkharris.com/when-seo-fails-single-channel-dependency-and-the-end-of-tutorspree",
+    "sourceTitle": "When SEO Fails: Single Channel Dependency and the End of Tutorspree",
+    "reviewed": "2026-12-08"
+  },
+  {
+    "id": "poppy",
+    "company": "Poppy",
+    "slug": "poppy",
+    "year": 2016,
+    "batch": "Winter 2016",
+    "title": "Plan the wind-down while you still have choices",
+    "author": "Avni Patel Thompson, interviewed by Kat Mañalac",
+    "kind": "Founder interview · YC",
+    "date": "2019-01-30",
+    "themes": [
+      "Responsible wind-down",
+      "Founder wellbeing",
+      "Scaling"
+    ],
+    "summary": "Thompson discusses unsuccessful scaling experiments, the final months of runway, and choosing to close Poppy. She describes helping employees and families through the transition and separating the company’s outcome from her self-worth.",
+    "lesson": "Reserve time and resources for employees and customers when planning a shutdown. Maintain honest investor communication before the final decision.",
+    "questions": [
+      "What resources would a responsible wind-down require?",
+      "Who needs to hear difficult news before cash is exhausted?"
+    ],
+    "unknown": "A childcare marketplace’s operating constraints should not be assumed to apply to every startup.",
+    "url": "https://www.ycombinator.com/blog/what-shutting-down-your-startup-feels-like-avni-patel-thompson-of-poppy-with-kat-manalac",
+    "sourceTitle": "What Shutting Down Your Startup Feels Like",
+    "reviewed": "2026-12-08"
+  },
+  {
+    "id": "homejoy",
+    "company": "Homejoy",
+    "slug": "homejoy",
+    "year": 2010,
+    "batch": "Summer 2010",
+    "title": "Software does not replace operating expertise",
+    "author": "Hunter Davis, former employee",
+    "kind": "Employee retrospective",
+    "date": "2015-11-02",
+    "themes": [
+      "Operations",
+      "Expansion",
+      "Unit economics"
+    ],
+    "summary": "Davis describes thin margins, inconsistent customer expectations, and the limits of solving a service business through software alone. He argues that premature international expansion diverted attention from operational problems.",
+    "lesson": "Validate service quality and local operating economics before expanding into another market. Treat this as an employee’s interpretation, not the sole explanation of Homejoy’s outcome.",
+    "questions": [
+      "Which service failures require operational expertise instead of another feature?",
+      "Is expansion supported by repeatable economics or fear of a competitor?"
+    ],
+    "unknown": "The current YC directory labels Homejoy Acquired. The historical operating shutdown and later asset or team outcomes are different events.",
+    "url": "https://www.linkedin.com/pulse/pondering-homejoys-failure-hunter-davis",
+    "sourceTitle": "Walking Away Successful — A Homejoy Postmortem",
+    "reviewed": "2026-12-08"
+  },
+  {
+    "id": "briefer",
+    "company": "Briefer",
+    "slug": "briefer",
+    "year": 2023,
+    "batch": "Summer 2023",
+    "title": "Developer enthusiasm is not buying urgency",
+    "author": "Lucas da Costa, co-founder",
+    "kind": "Founder product retrospective",
+    "date": "2024-04-22",
+    "themes": [
+      "Product-market fit",
+      "Enterprise sales",
+      "Pivots"
+    ],
+    "summary": "Da Costa describes an infrastructure product that attracted GitHub stars and a paying customer but struggled to repeat that sale. Small teams did not feel enough pain, while larger teams faced trust, implementation, and time-to-value barriers. The founders pivoted to Briefer.",
+    "lesson": "Validate recurring willingness to pay for a specific customer segment. Count the buyer’s integration burden and trust requirements as part of the product.",
+    "questions": [
+      "Which customers feel this problem strongly enough to pay now?",
+      "How much work and perceived risk must a buyer accept before seeing value?"
+    ],
+    "unknown": "This describes a failed product direction, not proof that Briefer itself failed. Resend announced its acquisition in August 2025; the directory still labels it inactive.",
+    "url": "https://briefer.cloud/blog/posts/pivoting-from-infra/",
+    "sourceTitle": "What we learned from a failed infrastructure DevTool",
+    "additionalSources": [
+      {
+        "url": "https://resend.com/blog/resend-acquires-briefer",
+        "title": "Resend acquires Briefer · August 5, 2025"
+      }
+    ],
+    "reviewed": "2026-12-08"
+  },
+  {
+    "id": "99dresses",
+    "company": "99dresses",
+    "slug": "99dresses",
+    "year": 2012,
+    "batch": "Winter 2012",
+    "title": "Build the team that can carry the product",
+    "author": "Nikki Durkin, interviewed by Andrew Warner",
+    "kind": "Founder interview",
+    "date": null,
+    "themes": [
+      "Co-founder alignment",
+      "Execution",
+      "Founder wellbeing"
+    ],
+    "summary": "Durkin recounts the repeated ups and downs of a clothing-exchange startup, including technical problems, difficulty working with developers, and co-founder friction. She discusses the experience of closing a business that had attracted users and funding.",
+    "lesson": "Check whether the founding team can reliably maintain the product and resolve disagreements. User interest and funding do not remove execution dependencies.",
+    "questions": [
+      "Who owns the technical work when something breaks?",
+      "What agreements and working habits help the team address friction early?"
+    ],
+    "unknown": "The transcript contains transcription gaps. The account is not reduced here to a single cause, and early setbacks are not treated as the date of the final closure.",
+    "url": "https://mixergy.com/interviews/nikki-durkin-99dresses-interview/",
+    "sourceTitle": "How 99dresses failed — with Nikki Durkin",
+    "reviewed": "2026-12-08"
+  },
+  {
+    "id": "starsky-robotics",
+    "company": "Starsky Robotics",
+    "slug": "starsky-robotics",
+    "year": 2016,
+    "batch": "Summer 2016",
+    "title": "A demo and reliable deployment are different milestones",
+    "author": "Stefan Seltz-Axmacher, co-founder",
+    "kind": "Founder postmortem",
+    "date": "2020-03-19",
+    "themes": [
+      "Technical risk",
+      "Fundraising",
+      "Deployment"
+    ],
+    "summary": "Seltz-Axmacher explains the gap between impressive autonomous-driving demonstrations and reliable deployment. He describes a failed financing round, the lengthy path to commercial returns, and helping the team transition as Starsky closed.",
+    "lesson": "Finance the work required for reliable operation, not only the next demonstration. Connect technical milestones to deployment economics and a realistic funding plan.",
+    "questions": [
+      "What remains between a successful demo and repeatable safe operation?",
+      "Can the company fund validation and deployment if the next round slips?"
+    ],
+    "unknown": "The founder’s judgments about AI and market timing reflect his 2020 perspective. They are not presented as a current forecast of autonomous driving.",
+    "url": "https://medium.com/starsky-robotics-blog/the-end-of-starsky-robotics-acb8a6a8a5f5",
+    "sourceTitle": "The End of Starsky Robotics",
+    "reviewed": "2026-12-08"
+  }
+]
