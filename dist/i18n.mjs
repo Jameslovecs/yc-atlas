@@ -1,5 +1,7 @@
+import {atlasChinese} from './atlas-i18n.mjs';
 // UI translations only. Original company/founder text and user notes are never translated implicitly.
 export const zh = {
+  ...atlasChinese,
   'YC Atlas — A clearer view of the startup ecosystem':'YC Atlas — YC 公司、创始人与失败研究',
   'Skip to results':'跳至搜索结果','THE STARTUP RESEARCH DESK':'创业公司研究工作台','WORKSPACE':'工作空间','Main navigation':'主导航',
   'Companies':'公司','Founders':'创始人','Failure Research':'失败研究','My workspace':'我的工作台','Cohort insights':'批次洞察','NEW':'新功能',

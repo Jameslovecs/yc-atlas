@@ -1,0 +1,18 @@
+{
+  "briefer": {
+    "explanation": {"en":"An open-source workspace where data teams use SQL and Python to analyze data and build dashboards.","zh":"让数据团队使用 SQL 和 Python 分析数据、制作仪表盘的开源工作台。"},
+    "explanation_source":"https://www.resend.com/blog/resend-acquires-briefer",
+    "events":[{"date":"2025-08-05","kind":"acquisition","en":"Resend announced that it had acquired Briefer. The announcement scheduled the hosted platform to sunset on November 5, 2025; that planned date alone does not verify completion.","zh":"Resend 宣布已收购 Briefer，并计划于 2025 年 11 月 5 日停止托管平台服务；计划日期本身不证明该安排已完成。","url":"https://www.resend.com/blog/resend-acquires-briefer","source":"Resend","reviewed":"2026-12-09"}],
+    "directory_conflict":true
+  },
+  "cron": {
+    "explanation":{"en":"A calendar app for planning your day, managing meetings and coordinating time with others.","zh":"帮助用户安排日程、管理会议并协调时间的日历应用。"},
+    "explanation_source":"https://www.notion.com/blog/notion-acquires-cron",
+    "events":[{"date":"2022-06-09","kind":"acquisition","en":"Notion announced the acquisition of Cron and said the team was joining Notion.","zh":"Notion 宣布收购 Cron，Cron 团队加入 Notion。","url":"https://www.notion.com/blog/notion-acquires-cron","source":"Notion","reviewed":"2026-12-09"}]
+  },
+  "resend": {
+    "explanation":{"en":"An email-sending service and API that developers integrate into their applications.","zh":"供开发者接入应用、发送邮件的服务与 API。"},
+    "explanation_source":"https://www.ycombinator.com/companies/resend",
+    "events":[{"date":"2025-08-05","kind":"acquisition","en":"Resend announced its acquisition of Briefer to strengthen its data infrastructure. This is an acquisition made by Resend, not a sale of Resend.","zh":"Resend 宣布收购 Briefer，以加强数据基础设施。这是 Resend 收购其他公司，并非 Resend 自身被收购。","url":"https://www.resend.com/blog/resend-acquires-briefer","source":"Resend","reviewed":"2026-12-09"}]
+  }
+}

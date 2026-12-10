@@ -12,6 +12,9 @@ No signup, API keys, paid APIs, or server required. Built with browser-native Ja
 - Search company names, descriptions, tags, founder names, and professional biographies.
 - Filter by batch scope, year, batch, industry, country, directory status, hiring, or founder availability.
 - Browse founders, read complete biographies, and open original public profiles.
+- Explore an interactive founder map with explicit origin evidence, a separate company-base view, cohort filters, regional rankings, unknowns, and CSV export.
+- Read a short description of each project, its directory status, team/hiring snapshot, and dated development links. Missing descriptions and later developments are labeled explicitly.
+- Filter companies by news coverage, reviewed milestones, or no indexed reports.
 - Compare up to three companies side by side.
 - Save companies into named lists and attach private browser-local research notes.
 - Export the entire filtered result set as CSV, including founder profiles or research lessons.
@@ -24,7 +27,10 @@ No signup, API keys, paid APIs, or server required. Built with browser-native Ja
 
 Use the **English / 中文** switch in the header or in an open profile. The interface, filters, messages, methodology, and all nine reviewed research notes are bilingual. Company descriptions, founder biographies, proper names, and source headlines retain their original language.
 
+The map controls, country/region names, coverage labels, project status explanations, and three reviewed company development summaries are also bilingual. Original project descriptions have an optional Google Translate link in Chinese mode; following it sends only that public excerpt to Google, never workspace notes. The product does not claim a human-reviewed Chinese translation of every company profile.
+
 - [Open in Chinese](https://jameslovecs.github.io/yc-atlas/?lang=zh) · [Open in English](https://jameslovecs.github.io/yc-atlas/?lang=en).
+- [Founder origins map](https://jameslovecs.github.io/yc-atlas/?lang=zh&view=map) · [Company-base map](https://jameslovecs.github.io/yc-atlas/?lang=en&view=map&mapMode=base).
 - Language selection follows the URL, then the saved browser preference, then the browser language. Unsupported languages fall back to English. Switching preserves filters, saved work, comparison selection, and an open note draft.
 - Shared URLs include the selected language. Chinese input methods are supported without searching mid-composition.
 - Search accepts common Chinese industry terms, such as 人工智能、开发者工具、金融科技. Reviewed notes can be searched by their English or Chinese text. This is not automatic translation of every company description.
@@ -43,8 +49,17 @@ Use the **English / 中文** switch in the header or in an open profile. The int
 | Inactive companies searched on HN | 1,121 |
 | Companies with retained automated research leads | 44 |
 | Manually reviewed published accounts | 9 |
+| Founders with reviewed origin evidence, all years | 194 |
+| Regions represented by reviewed origins, all years | 53 |
+| Founders with reviewed origin evidence, default scope | 123 / 6,089 |
+| Founders linked to a known company base, default scope | 5,890 / 6,089 |
+| Companies with indexed development news, all years | 2,102 |
+| Indexed development news links | 4,793 |
+| Companies with reviewed bilingual development summaries | 3 |
 
 Retrieved December 8, 2026 (America/Los_Angeles). Retrieval time does not imply every underlying profile was updated that day. Counts change on refresh.
+
+Origin evidence was reviewed and development links were imported December 9, 2026. Origin coverage is sparse (about 2% of recent founders); the map shows its denominator and unknown count. Company locations are not used to fill missing personal origins. Of 6,383 company records, 53 have neither a usable short nor long description and show an explicit missing-description message.
 
 ## Run locally
 
@@ -68,6 +83,7 @@ Use HTTP rather than opening `index.html` with `file://`, because the product lo
 
 ```sh
 python3 scripts/ingest.py
+python3 scripts/enrich.py
 python3 scripts/research.py
 npm test
 ```
@@ -75,6 +91,10 @@ npm test
 `ingest.py` reads two free public directory mirrors, joins company IDs, imports allowlisted professional fields, and atomically replaces the snapshot. It rejects an unexpectedly small primary response rather than publishing an empty index. It excludes batches after 2026 so the launch research window stays explicit.
 
 `research.py` searches Hacker News for every inactive company using three concurrent requests and a small per-request delay. It records successful and failed requests, matches only relevant titles, and labels the results as unverified leads. A future run may discover different results. It does not scrape login-only pages, bypass access controls, infer email addresses, or use a paid LLM.
+
+`enrich.py` validates reviewed origin excerpts against the current biographies and imports directory-linked news by exact company ID. If an origin's supporting text changes, that assignment is withheld and listed in the output's `stale_ids`. Run `python3 scripts/enrich.py --origins-only` to rebuild origin evidence without a network request. News headlines are discovery links, not independently verified outcomes; future-dated items are excluded. Reviewed company explanations and milestones live in `scripts/data/company-milestones.json`.
+
+The basemap is bundled and needs no tile service or API key. To rebuild it from Natural Earth's public-domain country/region boundaries, run `npm run build:map`. Map boundaries are a visualization convention, not a statement about sovereignty or personal identity.
 
 The optional **Refresh public data** GitHub Actions workflow runs on demand from the Actions tab. There is no scheduled refresh enabled. Successful refreshes commit the new snapshot and publish the GitHub Pages mirror. **The Sites deployment is a separate snapshot**: republish through Sites to update that URL too.
 
@@ -100,6 +120,8 @@ Important distinctions:
 4. **Recent cohorts are younger.** Snapshot status shares are not comparable lifetime failure probabilities. No causal claims or survival models are presented.
 5. **Public listing is not exhaustive membership.** Stealth, removed, or unpublished YC companies and founders may be absent. The product does not claim private access to YC's complete portfolio.
 6. **Profiles are self-reported.** Team size, biographies, and websites can be stale; a former domain can be repurposed. Use the original YC source to investigate discrepancies.
+7. **Origins require explicit evidence.** Birthplace, childhood, and explicit “originally from” statements are geographic context, not nationality, citizenship, or ethnicity. Names, schools, employers, and company bases do not establish an origin. A person can appear in more than one region.
+8. **A headline is not an outcome audit.** News dates are publication dates. Funding/acquisition headlines do not establish a completed transaction, financial return, or current operating condition. Reviewed milestones and directory snapshots remain visibly separate when they disagree.
 
 ## Privacy and security
 
@@ -119,25 +141,37 @@ dist/
   style.css           responsive styling
   app.mjs             UI, views, dialogs, local workspace, exports
   i18n.mjs            language selection and Chinese interface catalog
+  atlas-i18n.mjs      map and project-development translations
+  atlas.mjs           geography, brief, timeline, and export data helpers
+  map-ui.mjs          interactive self-hosted SVG map and evidence list
+  project-ui.mjs      project overview and development timeline
   core.mjs            pure filtering, pagination, sanitization, backup helpers
   data/
     companies.json    imported public directory snapshot
     cases.json        reviewed and attributed research notes
     cases.zh.json     Chinese translations with unchanged source attribution
     research-leads.json  automated discovery results and audit counts
+    geography.json    validated founder origin evidence
+    developments.json   linked news and reviewed milestones
+    world.json        simplified public-domain country/region geometry
 scripts/
   ingest.py           reproducible public-data import
+  enrich.py           origin validation and company news import
+  build_map.py        reproducible Natural Earth basemap build
+  data/               reviewed origin excerpts and company milestones
   research.py         public HN discovery
   research_exclusions.json  reviewed false-positive exclusions
 tests/
   core.test.mjs       data invariants and core-flow tests
   i18n.test.mjs       language resolution, search, translation boundaries
+  atlas.test.mjs      geography evidence, summaries, timelines, map bounds
+  test_enrich.py      stale-origin handling and news import boundaries
 .github/workflows/    public deployment and manual refresh
 ```
 
 ## Verification
 
-The Node test suite covers scope boundaries, combined filters, founder search, saved selection, deduplication, pagination, formula-safe CSV, HTML/link safety, backup validation, unique data IDs, research source attribution, and discovery counters. Browser QA is recorded in [QA.md](QA.md).
+`npm test` runs 29 Node tests and two Python tests. Coverage includes core flows, localization, exact origin evidence, scoped geography denominators, map bounds, project summaries, development-source matching, explicit unknowns, and stale/future/unsafe source handling. Browser QA is recorded in [QA.md](QA.md).
 
 ## License and attribution
 

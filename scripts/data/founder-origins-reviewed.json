@@ -1,0 +1,2164 @@
+[
+  {
+    "user_id": "21981",
+    "full_name": "Brian Chesky",
+    "countries": [
+      "US"
+    ],
+    "evidence": "Originally from New York",
+    "source_company": "airbnb",
+    "source_url": "https://www.ycombinator.com/companies/airbnb",
+    "reviewed": "2026-12-09"
+  },
+  {
+    "user_id": "22796",
+    "full_name": "Apoorva Mehta",
+    "countries": [
+      "IN"
+    ],
+    "evidence": "Indian-born",
+    "source_company": "instacart",
+    "source_url": "https://www.ycombinator.com/companies/instacart",
+    "reviewed": "2026-12-09"
+  },
+  {
+    "user_id": "25111",
+    "full_name": "Max Mullen",
+    "countries": [
+      "US"
+    ],
+    "evidence": "originally from Los Angeles",
+    "source_company": "instacart",
+    "source_url": "https://www.ycombinator.com/companies/instacart",
+    "reviewed": "2026-12-09"
+  },
+  {
+    "user_id": "38199",
+    "full_name": "Edrizio De La Cruz",
+    "countries": [
+      "DO",
+      "US"
+    ],
+    "evidence": "born in the Dominican Republic, grew up in Harlem",
+    "source_company": "arcus",
+    "source_url": "https://www.ycombinator.com/companies/arcus",
+    "reviewed": "2026-12-09"
+  },
+  {
+    "user_id": "5628",
+    "full_name": "Nicolas Dessaigne",
+    "countries": [
+      "FR"
+    ],
+    "evidence": "Originally from France",
+    "source_company": "algolia",
+    "source_url": "https://www.ycombinator.com/companies/algolia",
+    "reviewed": "2026-12-09"
+  },
+  {
+    "user_id": "3721",
+    "full_name": "Freddy Vega",
+    "countries": [
+      "CO"
+    ],
+    "evidence": "Born in Colombia",
+    "source_company": "platzi",
+    "source_url": "https://www.ycombinator.com/companies/platzi",
+    "reviewed": "2026-12-09"
+  },
+  {
+    "user_id": "75863",
+    "full_name": "Conor Murray",
+    "countries": [
+      "IE"
+    ],
+    "evidence": "Originally from Ireland",
+    "source_company": "openinvest",
+    "source_url": "https://www.ycombinator.com/companies/openinvest",
+    "reviewed": "2026-12-09"
+  },
+  {
+    "user_id": "110688",
+    "full_name": "Tin Hang Liu",
+    "countries": [
+      "IT"
+    ],
+    "evidence": "born in Italy",
+    "source_company": "open-motors",
+    "source_url": "https://www.ycombinator.com/companies/open-motors",
+    "reviewed": "2026-12-09"
+  },
+  {
+    "user_id": "106979",
+    "full_name": "Jonathan Asmis",
+    "countries": [
+      "CA"
+    ],
+    "evidence": "grew up in Toronto",
+    "source_company": "landed",
+    "source_url": "https://www.ycombinator.com/companies/landed",
+    "reviewed": "2026-12-09"
+  },
+  {
+    "user_id": "110619",
+    "full_name": "Justin Boogaard",
+    "countries": [
+      "US"
+    ],
+    "evidence": "Born: San Diego",
+    "source_company": "gogograndparent",
+    "source_url": "https://www.ycombinator.com/companies/gogograndparent",
+    "reviewed": "2026-12-09"
+  },
+  {
+    "user_id": "27",
+    "full_name": "Charlie Cheever",
+    "countries": [
+      "US"
+    ],
+    "evidence": "Grew up in Pittsburgh",
+    "source_company": "expo",
+    "source_url": "https://www.ycombinator.com/companies/expo",
+    "reviewed": "2026-12-09"
+  },
+  {
+    "user_id": "167435",
+    "full_name": "James Slezak",
+    "countries": [
+      "AU"
+    ],
+    "evidence": "Originally from Australia",
+    "source_company": "swayable",
+    "source_url": "https://www.ycombinator.com/companies/swayable",
+    "reviewed": "2026-12-09"
+  },
+  {
+    "user_id": "233513",
+    "full_name": "Olivier Porte",
+    "countries": [
+      "GB",
+      "JP",
+      "US"
+    ],
+    "evidence": "born in London, UK and raised in Tokyo, Japan and the Bay Area",
+    "source_company": "alpha-vantage",
+    "source_url": "https://www.ycombinator.com/companies/alpha-vantage",
+    "reviewed": "2026-12-09"
+  },
+  {
+    "user_id": "257844",
+    "full_name": "Kwame Ampem",
+    "countries": [
+      "US"
+    ],
+    "evidence": "grew up in the United States",
+    "source_company": "mentalhappy",
+    "source_url": "https://www.ycombinator.com/companies/mentalhappy",
+    "reviewed": "2026-12-09"
+  },
+  {
+    "user_id": "189434",
+    "full_name": "Andrew Parker",
+    "countries": [
+      "US"
+    ],
+    "evidence": "Grew up in South Florida",
+    "source_company": "papa",
+    "source_url": "https://www.ycombinator.com/companies/papa",
+    "reviewed": "2026-12-09"
+  },
+  {
+    "user_id": "295237",
+    "full_name": "Snigdha Sur",
+    "countries": [
+      "IN",
+      "US"
+    ],
+    "evidence": "born in Chhattisgarh, India; grew up in the Bronx and Queens, New York",
+    "source_company": "the-juggernaut",
+    "source_url": "https://www.ycombinator.com/companies/the-juggernaut",
+    "reviewed": "2026-12-09"
+  },
+  {
+    "user_id": "747",
+    "full_name": "Diego Saez Gil",
+    "countries": [
+      "AR"
+    ],
+    "evidence": "Born and raised in the north of Argentina",
+    "source_company": "pachama",
+    "source_url": "https://www.ycombinator.com/companies/pachama",
+    "reviewed": "2026-12-09"
+  },
+  {
+    "user_id": "23255",
+    "full_name": "Ramiro Berrelleza",
+    "countries": [
+      "MX"
+    ],
+    "evidence": "Originally from Mexico",
+    "source_company": "okteto",
+    "source_url": "https://www.ycombinator.com/companies/okteto",
+    "reviewed": "2026-12-09"
+  },
+  {
+    "user_id": "202960",
+    "full_name": "Diego Rey",
+    "countries": [
+      "AR"
+    ],
+    "evidence": "born in Bariloche, Argentina",
+    "source_company": "endpoint-health",
+    "source_url": "https://www.ycombinator.com/companies/endpoint-health",
+    "reviewed": "2026-12-09"
+  },
+  {
+    "user_id": "287518",
+    "full_name": "Jesse Zhang",
+    "countries": [
+      "US"
+    ],
+    "evidence": "grew up in the Boston area",
+    "source_company": "beacons",
+    "source_url": "https://www.ycombinator.com/companies/beacons",
+    "reviewed": "2026-12-09"
+  },
+  {
+    "user_id": "293172",
+    "full_name": "Yadgar Merani",
+    "countries": [
+      "GB",
+      "IQ"
+    ],
+    "evidence": "born in London and moved to Iraq at age 3",
+    "source_company": "lezzoo",
+    "source_url": "https://www.ycombinator.com/companies/lezzoo",
+    "reviewed": "2026-12-09"
+  },
+  {
+    "user_id": "273152",
+    "full_name": "Aaron Lazarus",
+    "countries": [
+      "US"
+    ],
+    "evidence": "originally from South Jersey",
+    "source_company": "encepheal-therapeutics",
+    "source_url": "https://www.ycombinator.com/companies/encepheal-therapeutics",
+    "reviewed": "2026-12-09"
+  },
+  {
+    "user_id": "266408",
+    "full_name": "Hanna Marie Asmussen",
+    "countries": [
+      "DE"
+    ],
+    "evidence": "originally from Northern Germany",
+    "source_company": "localyze",
+    "source_url": "https://www.ycombinator.com/companies/localyze",
+    "reviewed": "2026-12-09"
+  },
+  {
+    "user_id": "343105",
+    "full_name": "Di Qi",
+    "countries": [
+      "US"
+    ],
+    "evidence": "grew up in Americus, Georgia",
+    "source_company": "racer",
+    "source_url": "https://www.ycombinator.com/companies/racer",
+    "reviewed": "2026-12-09"
+  },
+  {
+    "user_id": "33022",
+    "full_name": "Soham Sankaran",
+    "countries": [
+      "IN"
+    ],
+    "evidence": "grew up in Bombay, India",
+    "source_company": "pashi",
+    "source_url": "https://www.ycombinator.com/companies/pashi",
+    "reviewed": "2026-12-09"
+  },
+  {
+    "user_id": "310811",
+    "full_name": "Keivan Shahida",
+    "countries": [
+      "US"
+    ],
+    "evidence": "raised in New York",
+    "source_company": "response",
+    "source_url": "https://www.ycombinator.com/companies/response",
+    "reviewed": "2026-12-09"
+  },
+  {
+    "user_id": "332693",
+    "full_name": "Kais Baillargeon",
+    "countries": [
+      "GB"
+    ],
+    "evidence": "raised in London",
+    "source_company": "response",
+    "source_url": "https://www.ycombinator.com/companies/response",
+    "reviewed": "2026-12-09"
+  },
+  {
+    "user_id": "411602",
+    "full_name": "Fernando Gomez Arriola",
+    "countries": [
+      "MX"
+    ],
+    "evidence": "born and raised in Mexico City",
+    "source_company": "nexu",
+    "source_url": "https://www.ycombinator.com/companies/nexu",
+    "reviewed": "2026-12-09"
+  },
+  {
+    "user_id": "483672",
+    "full_name": "Rodrigo Tognini",
+    "countries": [
+      "BR"
+    ],
+    "evidence": "I'm from Brazil",
+    "source_company": "conta-simples",
+    "source_url": "https://www.ycombinator.com/companies/conta-simples",
+    "reviewed": "2026-12-09"
+  },
+  {
+    "user_id": "300009",
+    "full_name": "Tim Boire",
+    "countries": [
+      "US"
+    ],
+    "evidence": "Grew up in Nashua, NH",
+    "source_company": "venostent",
+    "source_url": "https://www.ycombinator.com/companies/venostent",
+    "reviewed": "2026-12-09"
+  },
+  {
+    "user_id": "91104",
+    "full_name": "Josh Archer",
+    "countries": [
+      "US"
+    ],
+    "evidence": "Kentucky born and raised",
+    "source_company": "arketa",
+    "source_url": "https://www.ycombinator.com/companies/arketa",
+    "reviewed": "2026-12-09"
+  },
+  {
+    "user_id": "367440",
+    "full_name": "Cesar Talledo",
+    "countries": [
+      "PE"
+    ],
+    "evidence": "Born in Lima, Peru",
+    "source_company": "nestybox",
+    "source_url": "https://www.ycombinator.com/companies/nestybox",
+    "reviewed": "2026-12-09"
+  },
+  {
+    "user_id": "332423",
+    "full_name": "Moncef Biaz",
+    "countries": [
+      "MA"
+    ],
+    "evidence": "born and raised in Morocco",
+    "source_company": "artifact",
+    "source_url": "https://www.ycombinator.com/companies/artifact",
+    "reviewed": "2026-12-09"
+  },
+  {
+    "user_id": "332434",
+    "full_name": "Martin Gouy",
+    "countries": [
+      "FR"
+    ],
+    "evidence": "Originally from France",
+    "source_company": "artifact",
+    "source_url": "https://www.ycombinator.com/companies/artifact",
+    "reviewed": "2026-12-09"
+  },
+  {
+    "user_id": "513042",
+    "full_name": "Dominic Kwok",
+    "countries": [
+      "HK"
+    ],
+    "evidence": "originally from Hong Kong",
+    "source_company": "heron",
+    "source_url": "https://www.ycombinator.com/companies/heron",
+    "reviewed": "2026-12-09"
+  },
+  {
+    "user_id": "477773",
+    "full_name": "Graham Dick",
+    "countries": [
+      "CA"
+    ],
+    "evidence": "Originally from Vancouver, Canada",
+    "source_company": "lygg",
+    "source_url": "https://www.ycombinator.com/companies/lygg",
+    "reviewed": "2026-12-09"
+  },
+  {
+    "user_id": "493615",
+    "full_name": "Chris Tara-Browne",
+    "countries": [
+      "US"
+    ],
+    "evidence": "grew up in Sebastopol, CA",
+    "source_company": "unfurl",
+    "source_url": "https://www.ycombinator.com/companies/unfurl",
+    "reviewed": "2026-12-09"
+  },
+  {
+    "user_id": "620746",
+    "full_name": "Sebastien Siclait",
+    "countries": [
+      "US"
+    ],
+    "evidence": "I am from Miami, FL",
+    "source_company": "clay",
+    "source_url": "https://www.ycombinator.com/companies/clay",
+    "reviewed": "2026-12-09"
+  },
+  {
+    "user_id": "415286",
+    "full_name": "Harris Stolzenberg",
+    "countries": [
+      "US"
+    ],
+    "evidence": "born and raised in South Florida",
+    "source_company": "flok",
+    "source_url": "https://www.ycombinator.com/companies/flok",
+    "reviewed": "2026-12-09"
+  },
+  {
+    "user_id": "606716",
+    "full_name": "Kate Hiscox",
+    "countries": [
+      "GB"
+    ],
+    "evidence": "Originally from the UK",
+    "source_company": "sivo",
+    "source_url": "https://www.ycombinator.com/companies/sivo",
+    "reviewed": "2026-12-09"
+  },
+  {
+    "user_id": "608870",
+    "full_name": "Stanley Fich",
+    "countries": [
+      "US"
+    ],
+    "evidence": "Originally from the Bronx, NYC",
+    "source_company": "hyperglue",
+    "source_url": "https://www.ycombinator.com/companies/hyperglue",
+    "reviewed": "2026-12-09"
+  },
+  {
+    "user_id": "589286",
+    "full_name": "Adam Stansell",
+    "countries": [
+      "US"
+    ],
+    "evidence": "Born and raised in Seattle, WA",
+    "source_company": "axle-health",
+    "source_url": "https://www.ycombinator.com/companies/axle-health",
+    "reviewed": "2026-12-09"
+  },
+  {
+    "user_id": "583770",
+    "full_name": "Jonathan Sukhia",
+    "countries": [
+      "US"
+    ],
+    "evidence": "Originally from Tallahassee, Florida",
+    "source_company": "topkey",
+    "source_url": "https://www.ycombinator.com/companies/topkey",
+    "reviewed": "2026-12-09"
+  },
+  {
+    "user_id": "601826",
+    "full_name": "Nabil Oudghiri",
+    "countries": [
+      "MA"
+    ],
+    "evidence": "Grew up in Morocco",
+    "source_company": "briohr",
+    "source_url": "https://www.ycombinator.com/companies/briohr",
+    "reviewed": "2026-12-09"
+  },
+  {
+    "user_id": "455255",
+    "full_name": "Jon Sheller",
+    "countries": [
+      "US"
+    ],
+    "evidence": "Grew up in Iowa",
+    "source_company": "purpose-finance",
+    "source_url": "https://www.ycombinator.com/companies/purpose-finance",
+    "reviewed": "2026-12-09"
+  },
+  {
+    "user_id": "543719",
+    "full_name": "Roger Teran",
+    "countries": [
+      "SV"
+    ],
+    "evidence": "I am from El Salvador",
+    "source_company": "r2",
+    "source_url": "https://www.ycombinator.com/companies/r2",
+    "reviewed": "2026-12-09"
+  },
+  {
+    "user_id": "57082",
+    "full_name": "PJ Murray",
+    "countries": [
+      "ZA"
+    ],
+    "evidence": "South African born",
+    "source_company": "great-question",
+    "source_url": "https://www.ycombinator.com/companies/great-question",
+    "reviewed": "2026-12-09"
+  },
+  {
+    "user_id": "144487",
+    "full_name": "Christian Patiño",
+    "countries": [
+      "US",
+      "VE"
+    ],
+    "evidence": "Born in the US, raised in Venezuela",
+    "source_company": "coderhouse",
+    "source_url": "https://www.ycombinator.com/companies/coderhouse",
+    "reviewed": "2026-12-09"
+  },
+  {
+    "user_id": "598005",
+    "full_name": "Alan Karpovsky",
+    "countries": [
+      "AR"
+    ],
+    "evidence": "Born and raised in Buenos Aires",
+    "source_company": "mendel",
+    "source_url": "https://www.ycombinator.com/companies/mendel",
+    "reviewed": "2026-12-09"
+  },
+  {
+    "user_id": "660962",
+    "full_name": "Maxwell Perham",
+    "countries": [
+      "US"
+    ],
+    "evidence": "Grew up in a small town in Massachusetts",
+    "source_company": "mezli",
+    "source_url": "https://www.ycombinator.com/companies/mezli",
+    "reviewed": "2026-12-09"
+  },
+  {
+    "user_id": "417384",
+    "full_name": "Wale Oyepeju",
+    "countries": [
+      "NG"
+    ],
+    "evidence": "grew up in the busy part of Lagos called Ikeja",
+    "source_company": "vendease",
+    "source_url": "https://www.ycombinator.com/companies/vendease",
+    "reviewed": "2026-12-09"
+  },
+  {
+    "user_id": "131493",
+    "full_name": "Martina Möring",
+    "countries": [
+      "UY"
+    ],
+    "evidence": "Originally from Uruguay",
+    "source_company": "customily",
+    "source_url": "https://www.ycombinator.com/companies/customily",
+    "reviewed": "2026-12-09"
+  },
+  {
+    "user_id": "253182",
+    "full_name": "Quentin Rousseau",
+    "countries": [
+      "FR"
+    ],
+    "evidence": "Originally from France",
+    "source_company": "rootly",
+    "source_url": "https://www.ycombinator.com/companies/rootly",
+    "reviewed": "2026-12-09"
+  },
+  {
+    "user_id": "574251",
+    "full_name": "Alexander Li",
+    "countries": [
+      "CN",
+      "CA"
+    ],
+    "evidence": "Born in China, raised in Canada",
+    "source_company": "bree",
+    "source_url": "https://www.ycombinator.com/companies/bree",
+    "reviewed": "2026-12-09"
+  },
+  {
+    "user_id": "744960",
+    "full_name": "Jon Wright",
+    "countries": [
+      "US"
+    ],
+    "evidence": "Born and raised on Oahu",
+    "source_company": "govly",
+    "source_url": "https://www.ycombinator.com/companies/govly",
+    "reviewed": "2026-12-09"
+  },
+  {
+    "user_id": "726063",
+    "full_name": "Ali Nasser",
+    "countries": [
+      "EG"
+    ],
+    "evidence": "Born and raised in Cairo Egypt",
+    "source_company": "shipblu",
+    "source_url": "https://www.ycombinator.com/companies/shipblu",
+    "reviewed": "2026-12-09"
+  },
+  {
+    "user_id": "589235",
+    "full_name": "Lissy Giacoman",
+    "countries": [
+      "MX"
+    ],
+    "evidence": "born and raised in Monterrey, Mexico",
+    "source_company": "vinco",
+    "source_url": "https://www.ycombinator.com/companies/vinco",
+    "reviewed": "2026-12-09"
+  },
+  {
+    "user_id": "736069",
+    "full_name": "Salvador Rivero",
+    "countries": [
+      "MX"
+    ],
+    "evidence": "Born and raised in Mexico City",
+    "source_company": "levo",
+    "source_url": "https://www.ycombinator.com/companies/levo",
+    "reviewed": "2026-12-09"
+  },
+  {
+    "user_id": "471633",
+    "full_name": "Mike Bignold",
+    "countries": [
+      "CA"
+    ],
+    "evidence": "Born and raised in Canmore, Alberta",
+    "source_company": "bolster",
+    "source_url": "https://www.ycombinator.com/companies/bolster",
+    "reviewed": "2026-12-09"
+  },
+  {
+    "user_id": "521078",
+    "full_name": "Ismael Belkhayat",
+    "countries": [
+      "MA"
+    ],
+    "evidence": "Moroccan born & raised",
+    "source_company": "chari",
+    "source_url": "https://www.ycombinator.com/companies/chari",
+    "reviewed": "2026-12-09"
+  },
+  {
+    "user_id": "739834",
+    "full_name": "Jose Ignacio Galindo",
+    "countries": [
+      "AR"
+    ],
+    "evidence": "Born in Patagonia’s Ushuaia",
+    "source_company": "waterplan",
+    "source_url": "https://www.ycombinator.com/companies/waterplan",
+    "reviewed": "2026-12-09"
+  },
+  {
+    "user_id": "414316",
+    "full_name": "Joel Phillips",
+    "countries": [
+      "US"
+    ],
+    "evidence": "Originally from Colorado",
+    "source_company": "siglo",
+    "source_url": "https://www.ycombinator.com/companies/siglo",
+    "reviewed": "2026-12-09"
+  },
+  {
+    "user_id": "724105",
+    "full_name": "Aaron Barbieri-Aghib",
+    "countries": [
+      "US"
+    ],
+    "evidence": "grew up in San Francisco",
+    "source_company": "dime",
+    "source_url": "https://www.ycombinator.com/companies/dime",
+    "reviewed": "2026-12-09"
+  },
+  {
+    "user_id": "428414",
+    "full_name": "Alex Vilhena",
+    "countries": [
+      "BR",
+      "US"
+    ],
+    "evidence": "Raised between Brazil and the US",
+    "source_company": "malga",
+    "source_url": "https://www.ycombinator.com/companies/malga",
+    "reviewed": "2026-12-09"
+  },
+  {
+    "user_id": "488492",
+    "full_name": "Maddy Nguyen",
+    "countries": [
+      "US"
+    ],
+    "evidence": "originally from the SF Bay Area",
+    "source_company": "talentdrop",
+    "source_url": "https://www.ycombinator.com/companies/talentdrop",
+    "reviewed": "2026-12-09"
+  },
+  {
+    "user_id": "492491",
+    "full_name": "Janelle Tiulentino",
+    "countries": [
+      "US"
+    ],
+    "evidence": "I'm from Rio Vista, CA",
+    "source_company": "talentdrop",
+    "source_url": "https://www.ycombinator.com/companies/talentdrop",
+    "reviewed": "2026-12-09"
+  },
+  {
+    "user_id": "362067",
+    "full_name": "Karin Underwood",
+    "countries": [
+      "US"
+    ],
+    "evidence": "grew up in Pennsylvania",
+    "source_company": "verano-health",
+    "source_url": "https://www.ycombinator.com/companies/verano-health",
+    "reviewed": "2026-12-09"
+  },
+  {
+    "user_id": "150779",
+    "full_name": "Jimmy Young",
+    "countries": [
+      "AU"
+    ],
+    "evidence": "Grew up in Sydney, Australia",
+    "source_company": "cache",
+    "source_url": "https://www.ycombinator.com/companies/cache",
+    "reviewed": "2026-12-09"
+  },
+  {
+    "user_id": "593235",
+    "full_name": "Ong Tek Tjan",
+    "countries": [
+      "ID"
+    ],
+    "evidence": "born in Padang Indonesia",
+    "source_company": "titipku",
+    "source_url": "https://www.ycombinator.com/companies/titipku",
+    "reviewed": "2026-12-09"
+  },
+  {
+    "user_id": "404836",
+    "full_name": "Felipe Urzúa",
+    "countries": [
+      "CL"
+    ],
+    "evidence": "Originally from Curico, Chile",
+    "source_company": "chipax",
+    "source_url": "https://www.ycombinator.com/companies/chipax",
+    "reviewed": "2026-12-09"
+  },
+  {
+    "user_id": "779813",
+    "full_name": "William Bryk",
+    "countries": [
+      "US"
+    ],
+    "evidence": "grew up in NYC",
+    "source_company": "exa",
+    "source_url": "https://www.ycombinator.com/companies/exa",
+    "reviewed": "2026-12-09"
+  },
+  {
+    "user_id": "697864",
+    "full_name": "David Akinin",
+    "countries": [
+      "US"
+    ],
+    "evidence": "grew up in the US",
+    "source_company": "jabu",
+    "source_url": "https://www.ycombinator.com/companies/jabu",
+    "reviewed": "2026-12-09"
+  },
+  {
+    "user_id": "588560",
+    "full_name": "Sabih Mir",
+    "countries": [
+      "US"
+    ],
+    "evidence": "Born and raised just north of NYC",
+    "source_company": "mederva",
+    "source_url": "https://www.ycombinator.com/companies/mederva",
+    "reviewed": "2026-12-09"
+  },
+  {
+    "user_id": "840425",
+    "full_name": "Pooria Azimi",
+    "countries": [
+      "IR"
+    ],
+    "evidence": "Originally from Iran",
+    "source_company": "agave",
+    "source_url": "https://www.ycombinator.com/companies/agave",
+    "reviewed": "2026-12-09"
+  },
+  {
+    "user_id": "770117",
+    "full_name": "John Zucchi",
+    "countries": [
+      "CA"
+    ],
+    "evidence": "born and raised in Toronto",
+    "source_company": "agave",
+    "source_url": "https://www.ycombinator.com/companies/agave",
+    "reviewed": "2026-12-09"
+  },
+  {
+    "user_id": "858231",
+    "full_name": "Lauren Rothwell",
+    "countries": [
+      "IE"
+    ],
+    "evidence": "grew up in Ireland",
+    "source_company": "blaze",
+    "source_url": "https://www.ycombinator.com/companies/blaze",
+    "reviewed": "2026-12-09"
+  },
+  {
+    "user_id": "722547",
+    "full_name": "Xavier Lesage Moretti",
+    "countries": [
+      "FR"
+    ],
+    "evidence": "born and raised in Paris, France",
+    "source_company": "koala",
+    "source_url": "https://www.ycombinator.com/companies/koala",
+    "reviewed": "2026-12-09"
+  },
+  {
+    "user_id": "412448",
+    "full_name": "Jeong-Suh Choi",
+    "countries": [
+      "KR"
+    ],
+    "evidence": "Originally from Seoul, Korea",
+    "source_company": "bobidi",
+    "source_url": "https://www.ycombinator.com/companies/bobidi",
+    "reviewed": "2026-12-09"
+  },
+  {
+    "user_id": "162827",
+    "full_name": "Akshay Suhag",
+    "countries": [
+      "IN"
+    ],
+    "evidence": "Originally from New Delhi, India",
+    "source_company": "rehook-ai",
+    "source_url": "https://www.ycombinator.com/companies/rehook-ai",
+    "reviewed": "2026-12-09"
+  },
+  {
+    "user_id": "211401",
+    "full_name": "Brendan Lee Young",
+    "countries": [
+      "TT"
+    ],
+    "evidence": "originally from Trinidad and Tobago",
+    "source_company": "snaptrade",
+    "source_url": "https://www.ycombinator.com/companies/snaptrade",
+    "reviewed": "2026-12-09"
+  },
+  {
+    "user_id": "285661",
+    "full_name": "Cristóbal Grinbergs",
+    "countries": [
+      "CL"
+    ],
+    "evidence": "Born in Chile",
+    "source_company": "cardda",
+    "source_url": "https://www.ycombinator.com/companies/cardda",
+    "reviewed": "2026-12-09"
+  },
+  {
+    "user_id": "876872",
+    "full_name": "Mishaal Al Gergawi",
+    "countries": [
+      "AE"
+    ],
+    "evidence": "grew up in Dubai",
+    "source_company": "axis",
+    "source_url": "https://www.ycombinator.com/companies/axis",
+    "reviewed": "2026-12-09"
+  },
+  {
+    "user_id": "749007",
+    "full_name": "Roy Stillwell",
+    "countries": [
+      "US"
+    ],
+    "evidence": "Originally from Colorado",
+    "source_company": "nearwave",
+    "source_url": "https://www.ycombinator.com/companies/nearwave",
+    "reviewed": "2026-12-09"
+  },
+  {
+    "user_id": "195692",
+    "full_name": "Rakesh Goyal",
+    "countries": [
+      "IN"
+    ],
+    "evidence": "grew up in India",
+    "source_company": "velt",
+    "source_url": "https://www.ycombinator.com/companies/velt",
+    "reviewed": "2026-12-09"
+  },
+  {
+    "user_id": "669332",
+    "full_name": "Robert Hinckley",
+    "countries": [
+      "US"
+    ],
+    "evidence": "grew up in Idaho",
+    "source_company": "lovage",
+    "source_url": "https://www.ycombinator.com/companies/lovage",
+    "reviewed": "2026-12-09"
+  },
+  {
+    "user_id": "1977",
+    "full_name": "Jose Luis Perez",
+    "countries": [
+      "ES"
+    ],
+    "evidence": "I'm born and I live in Spain",
+    "source_company": "trackingplan",
+    "source_url": "https://www.ycombinator.com/companies/trackingplan",
+    "reviewed": "2026-12-09"
+  },
+  {
+    "user_id": "233073",
+    "full_name": "Neil Chen",
+    "countries": [
+      "CN"
+    ],
+    "evidence": "Born and raised in the Northern China",
+    "source_company": "ponyrun",
+    "source_url": "https://www.ycombinator.com/companies/ponyrun",
+    "reviewed": "2026-12-09"
+  },
+  {
+    "user_id": "853354",
+    "full_name": "Nish Ithayakumar",
+    "countries": [
+      "LK",
+      "CA"
+    ],
+    "evidence": "Born in Sri Lanka. Grew up in Vancouver",
+    "source_company": "ponyrun",
+    "source_url": "https://www.ycombinator.com/companies/ponyrun",
+    "reviewed": "2026-12-09"
+  },
+  {
+    "user_id": "517178",
+    "full_name": "Brad Brenner",
+    "countries": [
+      "RO"
+    ],
+    "evidence": "Originally from Romania",
+    "source_company": "joon-health",
+    "source_url": "https://www.ycombinator.com/companies/joon-health",
+    "reviewed": "2026-12-09"
+  },
+  {
+    "user_id": "302250",
+    "full_name": "Kevin Bunarjo",
+    "countries": [
+      "ID"
+    ],
+    "evidence": "originally from Jakarta, Indonesia",
+    "source_company": "joon-health",
+    "source_url": "https://www.ycombinator.com/companies/joon-health",
+    "reviewed": "2026-12-09"
+  },
+  {
+    "user_id": "820959",
+    "full_name": "Danilo Cabello",
+    "countries": [
+      "BR"
+    ],
+    "evidence": "born in Brazil",
+    "source_company": "venue-ink",
+    "source_url": "https://www.ycombinator.com/companies/venue-ink",
+    "reviewed": "2026-12-09"
+  },
+  {
+    "user_id": "10653",
+    "full_name": "Kwadwo Nyarko",
+    "countries": [
+      "GH",
+      "US"
+    ],
+    "evidence": "Born in Ghana, raised in The Bronx, NY",
+    "source_company": "nophin",
+    "source_url": "https://www.ycombinator.com/companies/nophin",
+    "reviewed": "2026-12-09"
+  },
+  {
+    "user_id": "590",
+    "full_name": "Paul Butler",
+    "countries": [
+      "CA"
+    ],
+    "evidence": "originally from Halifax, Canada",
+    "source_company": "jamsocket",
+    "source_url": "https://www.ycombinator.com/companies/jamsocket",
+    "reviewed": "2026-12-09"
+  },
+  {
+    "user_id": "299795",
+    "full_name": "Daniel Lewis",
+    "countries": [
+      "US"
+    ],
+    "evidence": "DC born and raised",
+    "source_company": "sendo",
+    "source_url": "https://www.ycombinator.com/companies/sendo",
+    "reviewed": "2026-12-09"
+  },
+  {
+    "user_id": "564961",
+    "full_name": "Eduardo Blancas",
+    "countries": [
+      "MX"
+    ],
+    "evidence": "Originally from Mexico",
+    "source_company": "ploomber",
+    "source_url": "https://www.ycombinator.com/companies/ploomber",
+    "reviewed": "2026-12-09"
+  },
+  {
+    "user_id": "506869",
+    "full_name": "Ido Michael",
+    "countries": [
+      "IL"
+    ],
+    "evidence": "Originally from Israel",
+    "source_company": "ploomber",
+    "source_url": "https://www.ycombinator.com/companies/ploomber",
+    "reviewed": "2026-12-09"
+  },
+  {
+    "user_id": "869032",
+    "full_name": "Heinin Zhang",
+    "countries": [
+      "DE",
+      "CN"
+    ],
+    "evidence": "grew up in Germany and China",
+    "source_company": "yhangry",
+    "source_url": "https://www.ycombinator.com/companies/yhangry",
+    "reviewed": "2026-12-09"
+  },
+  {
+    "user_id": "857382",
+    "full_name": "Siddhi Mittal",
+    "countries": [
+      "IN"
+    ],
+    "evidence": "grew up in India",
+    "source_company": "yhangry",
+    "source_url": "https://www.ycombinator.com/companies/yhangry",
+    "reviewed": "2026-12-09"
+  },
+  {
+    "user_id": "726675",
+    "full_name": "Kathryn Cross",
+    "countries": [
+      "US"
+    ],
+    "evidence": "Originally from Los Angeles",
+    "source_company": "anja-health",
+    "source_url": "https://www.ycombinator.com/companies/anja-health",
+    "reviewed": "2026-12-09"
+  },
+  {
+    "user_id": "899443",
+    "full_name": "Jay Chia",
+    "countries": [
+      "SG"
+    ],
+    "evidence": "originally from Singapore",
+    "source_company": "eventual",
+    "source_url": "https://www.ycombinator.com/companies/eventual",
+    "reviewed": "2026-12-09"
+  },
+  {
+    "user_id": "588526",
+    "full_name": "Nizar Batada",
+    "countries": [
+      "CA"
+    ],
+    "evidence": "grew up in Toronto",
+    "source_company": "eugit-therapeutics",
+    "source_url": "https://www.ycombinator.com/companies/eugit-therapeutics",
+    "reviewed": "2026-12-09"
+  },
+  {
+    "user_id": "517387",
+    "full_name": "James McWalter",
+    "countries": [
+      "IE"
+    ],
+    "evidence": "Originally from Ireland",
+    "source_company": "paces",
+    "source_url": "https://www.ycombinator.com/companies/paces",
+    "reviewed": "2026-12-09"
+  },
+  {
+    "user_id": "859445",
+    "full_name": "Salomon Serfati",
+    "countries": [
+      "VE"
+    ],
+    "evidence": "born in Caracas, Venezuela",
+    "source_company": "chariot-2",
+    "source_url": "https://www.ycombinator.com/companies/chariot-2",
+    "reviewed": "2026-12-09"
+  },
+  {
+    "user_id": "1001364",
+    "full_name": "Karim Saleh",
+    "countries": [
+      "EG"
+    ],
+    "evidence": "grew up in Egypt",
+    "source_company": "cerrion",
+    "source_url": "https://www.ycombinator.com/companies/cerrion",
+    "reviewed": "2026-12-09"
+  },
+  {
+    "user_id": "932567",
+    "full_name": "Shams Radjabaly",
+    "countries": [
+      "MG"
+    ],
+    "evidence": "Born and raised in Madagascar",
+    "source_company": "moneco",
+    "source_url": "https://www.ycombinator.com/companies/moneco",
+    "reviewed": "2026-12-09"
+  },
+  {
+    "user_id": "1028544",
+    "full_name": "Bilal Dahlab",
+    "countries": [
+      "CH"
+    ],
+    "evidence": "grew up in a popular neighborhood in Geneva",
+    "source_company": "moneco",
+    "source_url": "https://www.ycombinator.com/companies/moneco",
+    "reviewed": "2026-12-09"
+  },
+  {
+    "user_id": "1030365",
+    "full_name": "Kuassi Jimmy Kumako",
+    "countries": [
+      "BJ"
+    ],
+    "evidence": "born in Benin",
+    "source_company": "moneco",
+    "source_url": "https://www.ycombinator.com/companies/moneco",
+    "reviewed": "2026-12-09"
+  },
+  {
+    "user_id": "986341",
+    "full_name": "Prosser Cathey",
+    "countries": [
+      "US"
+    ],
+    "evidence": "grew up in Ligonier, PA",
+    "source_company": "voltic",
+    "source_url": "https://www.ycombinator.com/companies/voltic",
+    "reviewed": "2026-12-09"
+  },
+  {
+    "user_id": "1086453",
+    "full_name": "Jad Rahbany",
+    "countries": [
+      "LB"
+    ],
+    "evidence": "Originally from Lebanon",
+    "source_company": "tank-payments",
+    "source_url": "https://www.ycombinator.com/companies/tank-payments",
+    "reviewed": "2026-12-09"
+  },
+  {
+    "user_id": "910442",
+    "full_name": "Daniel Haven",
+    "countries": [
+      "NL"
+    ],
+    "evidence": "Born and Raised in Amsterdam",
+    "source_company": "slauth-io",
+    "source_url": "https://www.ycombinator.com/companies/slauth-io",
+    "reviewed": "2026-12-09"
+  },
+  {
+    "user_id": "2062726",
+    "full_name": "Evis Drenova",
+    "countries": [
+      "AL",
+      "US"
+    ],
+    "evidence": "born in Albania, grew up in Boston",
+    "source_company": "neosync",
+    "source_url": "https://www.ycombinator.com/companies/neosync",
+    "reviewed": "2026-12-09"
+  },
+  {
+    "user_id": "710971",
+    "full_name": "Alexandre Roubaud",
+    "countries": [
+      "FR"
+    ],
+    "evidence": "Originally from France",
+    "source_company": "bitstack",
+    "source_url": "https://www.ycombinator.com/companies/bitstack",
+    "reviewed": "2026-12-09"
+  },
+  {
+    "user_id": "1010279",
+    "full_name": "Deepak Singla",
+    "countries": [
+      "IN"
+    ],
+    "evidence": "Originally from India",
+    "source_company": "fini",
+    "source_url": "https://www.ycombinator.com/companies/fini",
+    "reviewed": "2026-12-09"
+  },
+  {
+    "user_id": "996529",
+    "full_name": "Hakim K",
+    "countries": [
+      "SE"
+    ],
+    "evidence": "Originally from Sweden",
+    "source_company": "fini",
+    "source_url": "https://www.ycombinator.com/companies/fini",
+    "reviewed": "2026-12-09"
+  },
+  {
+    "user_id": "794827",
+    "full_name": "Amer Baroudi",
+    "countries": [
+      "SY"
+    ],
+    "evidence": "Syrian-born",
+    "source_company": "nsave",
+    "source_url": "https://www.ycombinator.com/companies/nsave",
+    "reviewed": "2026-12-09"
+  },
+  {
+    "user_id": "870703",
+    "full_name": "Chandler Rogers",
+    "countries": [
+      "US"
+    ],
+    "evidence": "Originally from Washington State",
+    "source_company": "relay-health",
+    "source_url": "https://www.ycombinator.com/companies/relay-health",
+    "reviewed": "2026-12-09"
+  },
+  {
+    "user_id": "1033288",
+    "full_name": "Bianca Orsini",
+    "countries": [
+      "BR"
+    ],
+    "evidence": "Originally from Brasilia, Brazil",
+    "source_company": "drip",
+    "source_url": "https://www.ycombinator.com/companies/drip",
+    "reviewed": "2026-12-09"
+  },
+  {
+    "user_id": "1078741",
+    "full_name": "Steven Walentino",
+    "countries": [
+      "ID"
+    ],
+    "evidence": "Born and raised in Indonesia",
+    "source_company": "materee",
+    "source_url": "https://www.ycombinator.com/companies/materee",
+    "reviewed": "2026-12-09"
+  },
+  {
+    "user_id": "1149383",
+    "full_name": "Laduram Vishnoi",
+    "countries": [
+      "IN",
+      "GB"
+    ],
+    "evidence": "Born in a small town in India called Jodhpur, grew up in London",
+    "source_company": "middleware",
+    "source_url": "https://www.ycombinator.com/companies/middleware",
+    "reviewed": "2026-12-09"
+  },
+  {
+    "user_id": "785948",
+    "full_name": "Samrose Ahmed",
+    "countries": [
+      "US"
+    ],
+    "evidence": "grew up in NYC",
+    "source_company": "matano",
+    "source_url": "https://www.ycombinator.com/companies/matano",
+    "reviewed": "2026-12-09"
+  },
+  {
+    "user_id": "600738",
+    "full_name": "Kyle Galbraith",
+    "countries": [
+      "US"
+    ],
+    "evidence": "originally from Portland, Oregon",
+    "source_company": "depot",
+    "source_url": "https://www.ycombinator.com/companies/depot",
+    "reviewed": "2026-12-09"
+  },
+  {
+    "user_id": "888634",
+    "full_name": "Shanelle Roman",
+    "countries": [
+      "US"
+    ],
+    "evidence": "Originally from Minnesota",
+    "source_company": "indexical",
+    "source_url": "https://www.ycombinator.com/companies/indexical",
+    "reviewed": "2026-12-09"
+  },
+  {
+    "user_id": "741033",
+    "full_name": "Sam Stein",
+    "countries": [
+      "US"
+    ],
+    "evidence": "Born and raised in Atlanta, GA",
+    "source_company": "trigo",
+    "source_url": "https://www.ycombinator.com/companies/trigo",
+    "reviewed": "2026-12-09"
+  },
+  {
+    "user_id": "1182533",
+    "full_name": "Saba Fazeli",
+    "countries": [
+      "US"
+    ],
+    "evidence": "Born and raised in Berkeley, CA",
+    "source_company": "choppy",
+    "source_url": "https://www.ycombinator.com/companies/choppy",
+    "reviewed": "2026-12-09"
+  },
+  {
+    "user_id": "254744",
+    "full_name": "Josh Mitchell",
+    "countries": [
+      "GB"
+    ],
+    "evidence": "Grew up in a village near Manchester, England",
+    "source_company": "overlord",
+    "source_url": "https://www.ycombinator.com/companies/overlord",
+    "reviewed": "2026-12-09"
+  },
+  {
+    "user_id": "631526",
+    "full_name": "Parthi Duraisamy",
+    "countries": [
+      "IN"
+    ],
+    "evidence": "grew up in a lower-middle-class family in India",
+    "source_company": "alaan",
+    "source_url": "https://www.ycombinator.com/companies/alaan",
+    "reviewed": "2026-12-09"
+  },
+  {
+    "user_id": "1166644",
+    "full_name": "Wynn Wijaya",
+    "countries": [
+      "ID"
+    ],
+    "evidence": "born in Indonesia",
+    "source_company": "proglix",
+    "source_url": "https://www.ycombinator.com/companies/proglix",
+    "reviewed": "2026-12-09"
+  },
+  {
+    "user_id": "1205655",
+    "full_name": "Bob Criner",
+    "countries": [
+      "US",
+      "AU"
+    ],
+    "evidence": "Born in Nashville, TN, he moved to Australia at 10",
+    "source_company": "stralis-aircraft",
+    "source_url": "https://www.ycombinator.com/companies/stralis-aircraft",
+    "reviewed": "2026-12-09"
+  },
+  {
+    "user_id": "1138452",
+    "full_name": "Juan Moliner Malaxechevarría",
+    "countries": [
+      "ES"
+    ],
+    "evidence": "Spanish-born",
+    "source_company": "invopop",
+    "source_url": "https://www.ycombinator.com/companies/invopop",
+    "reviewed": "2026-12-09"
+  },
+  {
+    "user_id": "32370",
+    "full_name": "Mark Pfluger",
+    "countries": [
+      "DE"
+    ],
+    "evidence": "Originally from Munich, Germany",
+    "source_company": "openint",
+    "source_url": "https://www.ycombinator.com/companies/openint",
+    "reviewed": "2026-12-09"
+  },
+  {
+    "user_id": "360041",
+    "full_name": "Zeno Rocha",
+    "countries": [
+      "BR"
+    ],
+    "evidence": "originally from Brazil",
+    "source_company": "resend",
+    "source_url": "https://www.ycombinator.com/companies/resend",
+    "reviewed": "2026-12-09"
+  },
+  {
+    "user_id": "161367",
+    "full_name": "Ann Chan",
+    "countries": [
+      "HK"
+    ],
+    "evidence": "Originally from Hong Kong",
+    "source_company": "berry",
+    "source_url": "https://www.ycombinator.com/companies/berry",
+    "reviewed": "2026-12-09"
+  },
+  {
+    "user_id": "1251063",
+    "full_name": "Arnold Villatoro",
+    "countries": [
+      "HN"
+    ],
+    "evidence": "born in Honduras",
+    "source_company": "speccheck",
+    "source_url": "https://www.ycombinator.com/companies/speccheck",
+    "reviewed": "2026-12-09"
+  },
+  {
+    "user_id": "1279347",
+    "full_name": "Orestis Lykouropoulos",
+    "countries": [
+      "GR"
+    ],
+    "evidence": "Greek born",
+    "source_company": "aivideo-com",
+    "source_url": "https://www.ycombinator.com/companies/aivideo-com",
+    "reviewed": "2026-12-09"
+  },
+  {
+    "user_id": "1479724",
+    "full_name": "Mariam Ahmed",
+    "countries": [
+      "US"
+    ],
+    "evidence": "Born and raised in New York City",
+    "source_company": "menza",
+    "source_url": "https://www.ycombinator.com/companies/menza",
+    "reviewed": "2026-12-09"
+  },
+  {
+    "user_id": "1362703",
+    "full_name": "Kevin Cohen",
+    "countries": [
+      "VE"
+    ],
+    "evidence": "Originally from Venezuela",
+    "source_company": "vetrec",
+    "source_url": "https://www.ycombinator.com/companies/vetrec",
+    "reviewed": "2026-12-09"
+  },
+  {
+    "user_id": "642686",
+    "full_name": "Egor Gagin",
+    "countries": [
+      "CA"
+    ],
+    "evidence": "grew up in Canada",
+    "source_company": "lysto",
+    "source_url": "https://www.ycombinator.com/companies/lysto",
+    "reviewed": "2026-12-09"
+  },
+  {
+    "user_id": "1382168",
+    "full_name": "Alex Luis",
+    "countries": [
+      "JP"
+    ],
+    "evidence": "born in Tokyo",
+    "source_company": "sendblue",
+    "source_url": "https://www.ycombinator.com/companies/sendblue",
+    "reviewed": "2026-12-09"
+  },
+  {
+    "user_id": "1337055",
+    "full_name": "Luciana Reznik",
+    "countries": [
+      "AR"
+    ],
+    "evidence": "originally from Argentina",
+    "source_company": "cedalio",
+    "source_url": "https://www.ycombinator.com/companies/cedalio",
+    "reviewed": "2026-12-09"
+  },
+  {
+    "user_id": "1347229",
+    "full_name": "Patrick Baber",
+    "countries": [
+      "DE"
+    ],
+    "evidence": "Originally from East Germany",
+    "source_company": "tiptap",
+    "source_url": "https://www.ycombinator.com/companies/tiptap",
+    "reviewed": "2026-12-09"
+  },
+  {
+    "user_id": "414353",
+    "full_name": "Jonas Nelle",
+    "countries": [
+      "DE"
+    ],
+    "evidence": "Born and raised in Berlin",
+    "source_company": "autotab",
+    "source_url": "https://www.ycombinator.com/companies/autotab",
+    "reviewed": "2026-12-09"
+  },
+  {
+    "user_id": "857509",
+    "full_name": "Peter Huang",
+    "countries": [
+      "GB"
+    ],
+    "evidence": "British Born",
+    "source_company": "healthtech-1",
+    "source_url": "https://www.ycombinator.com/companies/healthtech-1",
+    "reviewed": "2026-12-09"
+  },
+  {
+    "user_id": "1519432",
+    "full_name": "Josh Passell",
+    "countries": [
+      "US"
+    ],
+    "evidence": "Born & raised in Palo Alto",
+    "source_company": "cora",
+    "source_url": "https://www.ycombinator.com/companies/cora",
+    "reviewed": "2026-12-09"
+  },
+  {
+    "user_id": "699099",
+    "full_name": "Blake Rouse",
+    "countries": [
+      "US"
+    ],
+    "evidence": "originally from South Carolina",
+    "source_company": "keystroke",
+    "source_url": "https://www.ycombinator.com/companies/keystroke",
+    "reviewed": "2026-12-09"
+  },
+  {
+    "user_id": "1530280",
+    "full_name": "Ian Hinkley",
+    "countries": [
+      "US"
+    ],
+    "evidence": "I'm from Raleigh, NC",
+    "source_company": "dgi-apparel",
+    "source_url": "https://www.ycombinator.com/companies/dgi-apparel",
+    "reviewed": "2026-12-09"
+  },
+  {
+    "user_id": "827967",
+    "full_name": "Aditya Joshi",
+    "countries": [
+      "US"
+    ],
+    "evidence": "grew up in Wichita, Kansas",
+    "source_company": "blume-benefits",
+    "source_url": "https://www.ycombinator.com/companies/blume-benefits",
+    "reviewed": "2026-12-09"
+  },
+  {
+    "user_id": "796900",
+    "full_name": "Lina Colucci",
+    "countries": [
+      "BR"
+    ],
+    "evidence": "originally from Brazil",
+    "source_company": "lemonslice",
+    "source_url": "https://www.ycombinator.com/companies/lemonslice",
+    "reviewed": "2026-12-09"
+  },
+  {
+    "user_id": "2732226",
+    "full_name": "Sidney Primas",
+    "countries": [
+      "CH"
+    ],
+    "evidence": "Originally from Switzerland",
+    "source_company": "lemonslice",
+    "source_url": "https://www.ycombinator.com/companies/lemonslice",
+    "reviewed": "2026-12-09"
+  },
+  {
+    "user_id": "1507819",
+    "full_name": "Sho Sugihara",
+    "countries": [
+      "JP"
+    ],
+    "evidence": "originally from Japan",
+    "source_company": "fuse-2",
+    "source_url": "https://www.ycombinator.com/companies/fuse-2",
+    "reviewed": "2026-12-09"
+  },
+  {
+    "user_id": "1541841",
+    "full_name": "Rachit Kataria",
+    "countries": [
+      "US"
+    ],
+    "evidence": "originally from the Bay Area",
+    "source_company": "centralize",
+    "source_url": "https://www.ycombinator.com/companies/centralize",
+    "reviewed": "2026-12-09"
+  },
+  {
+    "user_id": "547106",
+    "full_name": "Sahil Sinha",
+    "countries": [
+      "IN",
+      "GB"
+    ],
+    "evidence": "Grew up between India and the UK",
+    "source_company": "solari-ai",
+    "source_url": "https://www.ycombinator.com/companies/solari-ai",
+    "reviewed": "2026-12-09"
+  },
+  {
+    "user_id": "1772157",
+    "full_name": "Akhil Velagapudi",
+    "countries": [
+      "US"
+    ],
+    "evidence": "Grew up in New Jersey",
+    "source_company": "elodin",
+    "source_url": "https://www.ycombinator.com/companies/elodin",
+    "reviewed": "2026-12-09"
+  },
+  {
+    "user_id": "1341152",
+    "full_name": "Eric Mei",
+    "countries": [
+      "US"
+    ],
+    "evidence": "originally from New York",
+    "source_company": "opencall",
+    "source_url": "https://www.ycombinator.com/companies/opencall",
+    "reviewed": "2026-12-09"
+  },
+  {
+    "user_id": "1564262",
+    "full_name": "Philip Abel",
+    "countries": [
+      "NG"
+    ],
+    "evidence": "Originally from Nigeria",
+    "source_company": "cleva",
+    "source_url": "https://www.ycombinator.com/companies/cleva",
+    "reviewed": "2026-12-09"
+  },
+  {
+    "user_id": "129719",
+    "full_name": "Julia Wu",
+    "countries": [
+      "BR",
+      "CN"
+    ],
+    "evidence": "grew up between Brazil and China",
+    "source_company": "spark",
+    "source_url": "https://www.ycombinator.com/companies/spark",
+    "reviewed": "2026-12-09"
+  },
+  {
+    "user_id": "338967",
+    "full_name": "Ken Hendricks",
+    "countries": [
+      "IN",
+      "NZ"
+    ],
+    "evidence": "Born in Mumbai, brought up in New Zealand",
+    "source_company": "basepilot",
+    "source_url": "https://www.ycombinator.com/companies/basepilot",
+    "reviewed": "2026-12-09"
+  },
+  {
+    "user_id": "842820",
+    "full_name": "Pascal Wieler",
+    "countries": [
+      "DE"
+    ],
+    "evidence": "grew up in Germany",
+    "source_company": "basepilot",
+    "source_url": "https://www.ycombinator.com/companies/basepilot",
+    "reviewed": "2026-12-09"
+  },
+  {
+    "user_id": "1153773",
+    "full_name": "Josh Karol",
+    "countries": [
+      "US"
+    ],
+    "evidence": "originally from Connecticut",
+    "source_company": "crowdvolt",
+    "source_url": "https://www.ycombinator.com/companies/crowdvolt",
+    "reviewed": "2026-12-09"
+  },
+  {
+    "user_id": "668684",
+    "full_name": "Travis Ueki",
+    "countries": [
+      "US"
+    ],
+    "evidence": "Born and raised on Oahu, Hawaii",
+    "source_company": "doublezero",
+    "source_url": "https://www.ycombinator.com/companies/doublezero",
+    "reviewed": "2026-12-09"
+  },
+  {
+    "user_id": "1661865",
+    "full_name": "Max von Hippel",
+    "countries": [
+      "US"
+    ],
+    "evidence": "grew up in Anchorage Alaska",
+    "source_company": "benchify",
+    "source_url": "https://www.ycombinator.com/companies/benchify",
+    "reviewed": "2026-12-09"
+  },
+  {
+    "user_id": "426535",
+    "full_name": "Wilson Spearman",
+    "countries": [
+      "US"
+    ],
+    "evidence": "originally from upstate South Carolina",
+    "source_company": "creativemode",
+    "source_url": "https://www.ycombinator.com/companies/creativemode",
+    "reviewed": "2026-12-09"
+  },
+  {
+    "user_id": "1979895",
+    "full_name": "Jeffrey Tsaw",
+    "countries": [
+      "HK"
+    ],
+    "evidence": "originally from Hong Kong",
+    "source_company": "creativemode",
+    "source_url": "https://www.ycombinator.com/companies/creativemode",
+    "reviewed": "2026-12-09"
+  },
+  {
+    "user_id": "1630058",
+    "full_name": "Victoria Toli",
+    "countries": [
+      "GR"
+    ],
+    "evidence": "grew up in Athens, Greece",
+    "source_company": "finny-ai",
+    "source_url": "https://www.ycombinator.com/companies/finny-ai",
+    "reviewed": "2026-12-09"
+  },
+  {
+    "user_id": "1944134",
+    "full_name": "John McCambridge",
+    "countries": [
+      "NZ",
+      "GB"
+    ],
+    "evidence": "Born in New Zealand, raised in Scottish Highlands",
+    "source_company": "sharpe",
+    "source_url": "https://www.ycombinator.com/companies/sharpe",
+    "reviewed": "2026-12-09"
+  },
+  {
+    "user_id": "1960524",
+    "full_name": "Marvin Christopher Bornstein",
+    "countries": [
+      "DE"
+    ],
+    "evidence": "Grew up around Berlin",
+    "source_company": "zeit-ai",
+    "source_url": "https://www.ycombinator.com/companies/zeit-ai",
+    "reviewed": "2026-12-09"
+  },
+  {
+    "user_id": "1360788",
+    "full_name": "Bill Chen",
+    "countries": [
+      "CN",
+      "CA"
+    ],
+    "evidence": "Born in Shanghai and raised primarily in Vancouver, Canada",
+    "source_company": "riskangle",
+    "source_url": "https://www.ycombinator.com/companies/riskangle",
+    "reviewed": "2026-12-09"
+  },
+  {
+    "user_id": "1990568",
+    "full_name": "Daniel Lantz",
+    "countries": [
+      "US"
+    ],
+    "evidence": "originally from Texas",
+    "source_company": "thyme",
+    "source_url": "https://www.ycombinator.com/companies/thyme",
+    "reviewed": "2026-12-09"
+  },
+  {
+    "user_id": "1984796",
+    "full_name": "Kamal Nahas",
+    "countries": [
+      "LB"
+    ],
+    "evidence": "grew up in Lebanon",
+    "source_company": "serve-ai",
+    "source_url": "https://www.ycombinator.com/companies/serve-ai",
+    "reviewed": "2026-12-09"
+  },
+  {
+    "user_id": "854578",
+    "full_name": "Anthony Rassi",
+    "countries": [
+      "LB"
+    ],
+    "evidence": "grew up in Lebanon",
+    "source_company": "serve-ai",
+    "source_url": "https://www.ycombinator.com/companies/serve-ai",
+    "reviewed": "2026-12-09"
+  },
+  {
+    "user_id": "2060886",
+    "full_name": "Sammy Greenwall",
+    "countries": [
+      "US"
+    ],
+    "evidence": "born and raised in the Bay Area",
+    "source_company": "henry-2",
+    "source_url": "https://www.ycombinator.com/companies/henry-2",
+    "reviewed": "2026-12-09"
+  },
+  {
+    "user_id": "570384",
+    "full_name": "Chrisjan Wust",
+    "countries": [
+      "ZA"
+    ],
+    "evidence": "Originally from Cape Town",
+    "source_company": "sphinx",
+    "source_url": "https://www.ycombinator.com/companies/sphinx",
+    "reviewed": "2026-12-09"
+  },
+  {
+    "user_id": "2347519",
+    "full_name": "Mattia Mauro",
+    "countries": [
+      "IT",
+      "CH",
+      "KR",
+      "FR"
+    ],
+    "evidence": "grew up between Italy, Switzerland, South Korea and France",
+    "source_company": "excellence-learning",
+    "source_url": "https://www.ycombinator.com/companies/excellence-learning",
+    "reviewed": "2026-12-09"
+  },
+  {
+    "user_id": "2228575",
+    "full_name": "Maciej Szymczyk",
+    "countries": [
+      "PL"
+    ],
+    "evidence": "grew up in Poland",
+    "source_company": "salespatriot",
+    "source_url": "https://www.ycombinator.com/companies/salespatriot",
+    "reviewed": "2026-12-09"
+  },
+  {
+    "user_id": "2421683",
+    "full_name": "Tyrone Davis III",
+    "countries": [
+      "US"
+    ],
+    "evidence": "I'm from NYC",
+    "source_company": "miyagi-labs",
+    "source_url": "https://www.ycombinator.com/companies/miyagi-labs",
+    "reviewed": "2026-12-09"
+  },
+  {
+    "user_id": "546268",
+    "full_name": "Guang Cui",
+    "countries": [
+      "US"
+    ],
+    "evidence": "originally from Maryland",
+    "source_company": "miyagi-labs",
+    "source_url": "https://www.ycombinator.com/companies/miyagi-labs",
+    "reviewed": "2026-12-09"
+  },
+  {
+    "user_id": "1300501",
+    "full_name": "Abhi Balijepalli",
+    "countries": [
+      "US"
+    ],
+    "evidence": "Grew up in Seattle",
+    "source_company": "copycat-ai",
+    "source_url": "https://www.ycombinator.com/companies/copycat-ai",
+    "reviewed": "2026-12-09"
+  },
+  {
+    "user_id": "1532285",
+    "full_name": "Kai Brokering",
+    "countries": [
+      "JP",
+      "US"
+    ],
+    "evidence": "Born in Tokyo moved to the U.S. at 15",
+    "source_company": "voiceos",
+    "source_url": "https://www.ycombinator.com/companies/voiceos",
+    "reviewed": "2026-12-09"
+  },
+  {
+    "user_id": "2544844",
+    "full_name": "Bill Wang",
+    "countries": [
+      "CN"
+    ],
+    "evidence": "Shenzhen-born",
+    "source_company": "besimple-ai",
+    "source_url": "https://www.ycombinator.com/companies/besimple-ai",
+    "reviewed": "2026-12-09"
+  },
+  {
+    "user_id": "2382454",
+    "full_name": "Lucas Ewing",
+    "countries": [
+      "SE"
+    ],
+    "evidence": "born and raised in Stockholm Sweden",
+    "source_company": "lilac",
+    "source_url": "https://www.ycombinator.com/companies/lilac",
+    "reviewed": "2026-12-09"
+  },
+  {
+    "user_id": "1366962",
+    "full_name": "Bora Mutluoglu",
+    "countries": [
+      "US"
+    ],
+    "evidence": "Bay area born and raised",
+    "source_company": "reacher",
+    "source_url": "https://www.ycombinator.com/companies/reacher",
+    "reviewed": "2026-12-09"
+  },
+  {
+    "user_id": "2675762",
+    "full_name": "Ryan McCarroll",
+    "countries": [
+      "GB"
+    ],
+    "evidence": "grew up in Northern Ireland",
+    "source_company": "answerthis",
+    "source_url": "https://www.ycombinator.com/companies/answerthis",
+    "reviewed": "2026-12-09"
+  },
+  {
+    "user_id": "1454838",
+    "full_name": "Brendan Kellam",
+    "countries": [
+      "CA"
+    ],
+    "evidence": "originally from Toronto",
+    "source_company": "sourcebot",
+    "source_url": "https://www.ycombinator.com/companies/sourcebot",
+    "reviewed": "2026-12-09"
+  },
+  {
+    "user_id": "1165268",
+    "full_name": "Niranjan Baskaran",
+    "countries": [
+      "IN"
+    ],
+    "evidence": "Born in India",
+    "source_company": "confluence-labs",
+    "source_url": "https://www.ycombinator.com/companies/confluence-labs",
+    "reviewed": "2026-12-09"
+  },
+  {
+    "user_id": "2822007",
+    "full_name": "Alexander Le Maitre",
+    "countries": [
+      "GG"
+    ],
+    "evidence": "I'm from a small island called Guernsey",
+    "source_company": "seeing-systems",
+    "source_url": "https://www.ycombinator.com/companies/seeing-systems",
+    "reviewed": "2026-12-09"
+  },
+  {
+    "user_id": "1428384",
+    "full_name": "Ethan Shea",
+    "countries": [
+      "US"
+    ],
+    "evidence": "grew up in Seattle",
+    "source_company": "regbase",
+    "source_url": "https://www.ycombinator.com/companies/regbase",
+    "reviewed": "2026-12-09"
+  },
+  {
+    "user_id": "3276162",
+    "full_name": "Benjamin Finch",
+    "countries": [
+      "US",
+      "MN",
+      "KE",
+      "ID"
+    ],
+    "evidence": "grew up in Maryland, Mongolia, Kenya, and Indonesia",
+    "source_company": "multiplier",
+    "source_url": "https://www.ycombinator.com/companies/multiplier",
+    "reviewed": "2026-12-09"
+  },
+  {
+    "user_id": "3351069",
+    "full_name": "Emil Falk",
+    "countries": [
+      "SE"
+    ],
+    "evidence": "Grew up in a machining shop in Sweden",
+    "source_company": "tenet-industries",
+    "source_url": "https://www.ycombinator.com/companies/tenet-industries",
+    "reviewed": "2026-12-09"
+  },
+  {
+    "user_id": "2202789",
+    "full_name": "Tim Zinkl",
+    "countries": [
+      "BR",
+      "ES",
+      "CN"
+    ],
+    "evidence": "Grew up in Brazil, Spain and China",
+    "source_company": "pairio",
+    "source_url": "https://www.ycombinator.com/companies/pairio",
+    "reviewed": "2026-12-09"
+  },
+  {
+    "user_id": "1407855",
+    "full_name": "Liam McBride",
+    "countries": [
+      "US"
+    ],
+    "evidence": "originally from Mountain View, CA",
+    "source_company": "useparrot",
+    "source_url": "https://www.ycombinator.com/companies/useparrot",
+    "reviewed": "2026-12-09"
+  },
+  {
+    "user_id": "2623220",
+    "full_name": "Edward Haryono",
+    "countries": [
+      "ID"
+    ],
+    "evidence": "grew up in Indonesia",
+    "source_company": "saudara-ai",
+    "source_url": "https://www.ycombinator.com/companies/saudara-ai",
+    "reviewed": "2026-12-09"
+  },
+  {
+    "user_id": "3038319",
+    "full_name": "Benjamin Martindale",
+    "countries": [
+      "CA"
+    ],
+    "evidence": "Grew up in his family's importing business in Toronto",
+    "source_company": "donkey",
+    "source_url": "https://www.ycombinator.com/companies/donkey",
+    "reviewed": "2026-12-09"
+  },
+  {
+    "user_id": "740114",
+    "full_name": "Brian Wu",
+    "countries": [
+      "US"
+    ],
+    "evidence": "Born & raised in NYC",
+    "source_company": "central-blue",
+    "source_url": "https://www.ycombinator.com/companies/central-blue",
+    "reviewed": "2026-12-09"
+  },
+  {
+    "user_id": "1018569",
+    "full_name": "Kevin Miao",
+    "countries": [
+      "NL"
+    ],
+    "evidence": "Born and raised in the Netherlands",
+    "source_company": "perceptual-labs",
+    "source_url": "https://www.ycombinator.com/companies/perceptual-labs",
+    "reviewed": "2026-12-09"
+  },
+  {
+    "user_id": "2606122",
+    "full_name": "Emmanuel Hernandez",
+    "countries": [
+      "US"
+    ],
+    "evidence": "grew up in the Chicago suburbs",
+    "source_company": "ploid",
+    "source_url": "https://www.ycombinator.com/companies/ploid",
+    "reviewed": "2026-12-09"
+  }
+]
